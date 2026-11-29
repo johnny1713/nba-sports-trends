@@ -4692,6 +4692,140 @@
     "warn": 2
    }
   ],
+  "results": {
+   "388783": {
+    "away": 116,
+    "home": 91
+   },
+   "388784": {
+    "away": 118,
+    "home": 116
+   },
+   "388785": {
+    "away": 107,
+    "home": 108
+   },
+   "388786": {
+    "away": 111,
+    "home": 119
+   },
+   "388787": {
+    "away": 93,
+    "home": 131
+   }
+  }
+ },
+ "2026-11-29": {
+  "games": {
+   "388788": {
+    "away": "lakers",
+    "home": "grizzlies"
+   },
+   "388789": {
+    "away": "celtics",
+    "home": "spurs"
+   },
+   "388790": {
+    "away": "suns",
+    "home": "jazz"
+   },
+   "388791": {
+    "away": "magic",
+    "home": "pistons"
+   },
+   "388792": {
+    "away": "nuggets",
+    "home": "raptors"
+   },
+   "388793": {
+    "away": "heat",
+    "home": "cavaliers"
+   },
+   "388794": {
+    "away": "hawks",
+    "home": "knicks"
+   },
+   "388795": {
+    "away": "pelicans",
+    "home": "trail blazers"
+   },
+   "388796": {
+    "away": "clippers",
+    "home": "warriors"
+   },
+   "388797": {
+    "away": "timberwolves",
+    "home": "kings"
+   }
+  },
+  "picks": [
+   {
+    "algo": "combined",
+    "bet_on": null,
+    "direction": "Under",
+    "gid": "388793",
+    "line": 240.5,
+    "market": "Total",
+    "score": 73.1,
+    "score_sit": 73.1,
+    "score_trend": null,
+    "top_ai": true,
+    "top_sides": false,
+    "top_totals": true,
+    "warn": 5
+   },
+   {
+    "algo": "trend",
+    "bet_on": null,
+    "direction": "Over",
+    "gid": "388793",
+    "line": 240.5,
+    "market": "Total",
+    "score": 51.9,
+    "score_sit": null,
+    "score_trend": 51.9,
+    "warn": 2
+   },
+   {
+    "algo": "sit",
+    "bet_on": null,
+    "direction": "Under",
+    "gid": "388793",
+    "line": 240.5,
+    "market": "Total",
+    "score": 73.1,
+    "score_sit": 73.1,
+    "score_trend": null,
+    "warn": 5
+   },
+   {
+    "algo": "combined",
+    "bet_on": null,
+    "direction": "Under",
+    "gid": "388789",
+    "line": 216.0,
+    "market": "Total",
+    "score": 60.6,
+    "score_sit": 60.6,
+    "score_trend": null,
+    "top_ai": true,
+    "top_sides": false,
+    "top_totals": true,
+    "warn": 0
+   },
+   {
+    "algo": "sit",
+    "bet_on": null,
+    "direction": "Under",
+    "gid": "388789",
+    "line": 216.0,
+    "market": "Total",
+    "score": 60.6,
+    "score_sit": 60.6,
+    "score_trend": null,
+    "warn": 0
+   }
+  ],
   "results": {}
  }
 }

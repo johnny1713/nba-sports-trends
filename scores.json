@@ -4366,5 +4366,65 @@
     "spread_away": null
    }
   ]
+ },
+ "2026-11-28": {
+  "complete": true,
+  "games": [
+   {
+    "away": "magic",
+    "away_score": 116,
+    "cover": "away",
+    "final": true,
+    "gid": "388783",
+    "home": "wizards",
+    "home_score": 91,
+    "preseason": false,
+    "spread_away": null
+   },
+   {
+    "away": "nets",
+    "away_score": 118,
+    "cover": "away",
+    "final": true,
+    "gid": "388784",
+    "home": "hornets",
+    "home_score": 116,
+    "preseason": false,
+    "spread_away": null
+   },
+   {
+    "away": "pacers",
+    "away_score": 107,
+    "cover": "home",
+    "final": true,
+    "gid": "388785",
+    "home": "bulls",
+    "home_score": 108,
+    "preseason": false,
+    "spread_away": null
+   },
+   {
+    "away": "thunder",
+    "away_score": 111,
+    "cover": "home",
+    "final": true,
+    "gid": "388786",
+    "home": "bucks",
+    "home_score": 119,
+    "preseason": false,
+    "spread_away": null
+   },
+   {
+    "away": "76ers",
+    "away_score": 93,
+    "cover": "home",
+    "final": true,
+    "gid": "388787",
+    "home": "rockets",
+    "home_score": 131,
+    "preseason": false,
+    "spread_away": null
+   }
+  ]
  }
 }

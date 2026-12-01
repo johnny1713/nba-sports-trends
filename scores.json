@@ -4541,5 +4541,87 @@
     "spread_away": null
    }
   ]
+ },
+ "2026-11-30": {
+  "complete": true,
+  "games": [
+   {
+    "away": "nuggets",
+    "away_score": 99,
+    "cover": "home",
+    "final": true,
+    "gid": "388799",
+    "home": "pistons",
+    "home_score": 112,
+    "preseason": false,
+    "spread_away": null
+   },
+   {
+    "away": "wizards",
+    "away_score": 103,
+    "cover": "home",
+    "final": true,
+    "gid": "388798",
+    "home": "hornets",
+    "home_score": 115,
+    "preseason": false,
+    "spread_away": null
+   },
+   {
+    "away": "lakers",
+    "away_score": 105,
+    "cover": "away",
+    "final": true,
+    "gid": "388800",
+    "home": "rockets",
+    "home_score": 110,
+    "preseason": false,
+    "spread_away": null
+   },
+   {
+    "away": "thunder",
+    "away_score": 109,
+    "cover": "home",
+    "final": true,
+    "gid": "388801",
+    "home": "nets",
+    "home_score": 101,
+    "preseason": false,
+    "spread_away": null
+   },
+   {
+    "away": "celtics",
+    "away_score": 125,
+    "cover": "away",
+    "final": true,
+    "gid": "388802",
+    "home": "mavericks",
+    "home_score": 101,
+    "preseason": false,
+    "spread_away": null
+   },
+   {
+    "away": "spurs",
+    "away_score": 125,
+    "cover": "home",
+    "final": true,
+    "gid": "388803",
+    "home": "bucks",
+    "home_score": 132,
+    "preseason": false,
+    "spread_away": null
+   },
+   {
+    "away": "pelicans",
+    "away_score": 113,
+    "cover": "away",
+    "final": true,
+    "gid": "388804",
+    "home": "kings",
+    "home_score": 105,
+    "preseason": false,
+    "spread_away": null
+   }
+  ]
  }
 }

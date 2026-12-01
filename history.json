@@ -4941,6 +4941,101 @@
     "warn": 0
    }
   ],
+  "results": {
+   "388798": {
+    "away": 103,
+    "home": 115
+   },
+   "388799": {
+    "away": 99,
+    "home": 112
+   },
+   "388800": {
+    "away": 105,
+    "home": 110
+   },
+   "388801": {
+    "away": 109,
+    "home": 101
+   },
+   "388802": {
+    "away": 125,
+    "home": 101
+   },
+   "388803": {
+    "away": 125,
+    "home": 132
+   },
+   "388804": {
+    "away": 113,
+    "home": 105
+   }
+  }
+ },
+ "2026-12-01": {
+  "games": {
+   "388805": {
+    "away": "pacers",
+    "home": "cavaliers"
+   },
+   "388806": {
+    "away": "grizzlies",
+    "home": "76ers"
+   },
+   "388807": {
+    "away": "hawks",
+    "home": "heat"
+   },
+   "388808": {
+    "away": "knicks",
+    "home": "bulls"
+   },
+   "388809": {
+    "away": "raptors",
+    "home": "rockets"
+   },
+   "388810": {
+    "away": "clippers",
+    "home": "suns"
+   },
+   "388811": {
+    "away": "timberwolves",
+    "home": "trail blazers"
+   },
+   "388812": {
+    "away": "jazz",
+    "home": "warriors"
+   }
+  },
+  "picks": [
+   {
+    "algo": "combined",
+    "bet_on": null,
+    "direction": "Over",
+    "gid": "388806",
+    "line": 228.0,
+    "market": "Total",
+    "score": 57.5,
+    "score_sit": 57.5,
+    "score_trend": null,
+    "top_ai": true,
+    "top_sides": false,
+    "top_totals": true,
+    "warn": 0
+   },
+   {
+    "algo": "sit",
+    "bet_on": null,
+    "direction": "Over",
+    "gid": "388806",
+    "line": 228.0,
+    "market": "Total",
+    "score": 57.5,
+    "score_sit": 57.5,
+    "score_trend": null,
+    "warn": 0
+   }
+  ],
   "results": {}
  }
 }

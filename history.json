@@ -5036,6 +5036,144 @@
     "warn": 0
    }
   ],
+  "results": {
+   "388805": {
+    "away": 124,
+    "home": 107
+   },
+   "388806": {
+    "away": 97,
+    "home": 103
+   },
+   "388807": {
+    "away": 100,
+    "home": 105
+   },
+   "388808": {
+    "away": 117,
+    "home": 123
+   },
+   "388809": {
+    "away": 114,
+    "home": 119
+   },
+   "388810": {
+    "away": 104,
+    "home": 94
+   },
+   "388811": {
+    "away": 113,
+    "home": 104
+   },
+   "388812": {
+    "away": 114,
+    "home": 110
+   }
+  }
+ },
+ "2026-12-02": {
+  "games": {
+   "388813": {
+    "away": "nuggets",
+    "home": "76ers"
+   },
+   "388814": {
+    "away": "grizzlies",
+    "home": "pistons"
+   },
+   "388815": {
+    "away": "hornets",
+    "home": "celtics"
+   },
+   "388816": {
+    "away": "knicks",
+    "home": "bucks"
+   },
+   "388817": {
+    "away": "magic",
+    "home": "mavericks"
+   },
+   "388818": {
+    "away": "lakers",
+    "home": "pelicans"
+   },
+   "388819": {
+    "away": "nets",
+    "home": "thunder"
+   },
+   "388820": {
+    "away": "kings",
+    "home": "suns"
+   },
+   "388821": {
+    "away": "timberwolves",
+    "home": "clippers"
+   },
+   "388822": {
+    "away": "pacers",
+    "home": "hawks"
+   },
+   "388825": {
+    "away": "raptors",
+    "home": "spurs"
+   }
+  },
+  "picks": [
+   {
+    "algo": "combined",
+    "bet_on": null,
+    "direction": "Over",
+    "gid": "388819",
+    "line": 221.5,
+    "market": "Total",
+    "score": 53.5,
+    "score_sit": null,
+    "score_trend": 53.5,
+    "top_ai": true,
+    "top_sides": false,
+    "top_totals": true,
+    "warn": 0
+   },
+   {
+    "algo": "trend",
+    "bet_on": null,
+    "direction": "Over",
+    "gid": "388819",
+    "line": 221.5,
+    "market": "Total",
+    "score": 53.5,
+    "score_sit": null,
+    "score_trend": 53.5,
+    "warn": 0
+   },
+   {
+    "algo": "combined",
+    "bet_on": "away",
+    "direction": null,
+    "gid": "388818",
+    "line": null,
+    "market": "Moneyline",
+    "score": 61.4,
+    "score_sit": null,
+    "score_trend": 61.4,
+    "top_ai": true,
+    "top_sides": true,
+    "top_totals": false,
+    "warn": 0
+   },
+   {
+    "algo": "trend",
+    "bet_on": "away",
+    "direction": null,
+    "gid": "388818",
+    "line": null,
+    "market": "Moneyline",
+    "score": 61.4,
+    "score_sit": null,
+    "score_trend": 61.4,
+    "warn": 0
+   }
+  ],
   "results": {}
  }
 }

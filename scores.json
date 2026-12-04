@@ -4842,5 +4842,43 @@
     "spread_away": null
    }
   ]
+ },
+ "2026-12-03": {
+  "complete": true,
+  "games": [
+   {
+    "away": "wizards",
+    "away_score": 121,
+    "cover": "away",
+    "final": true,
+    "gid": "388823",
+    "home": "heat",
+    "home_score": 125,
+    "preseason": false,
+    "spread_away": null
+   },
+   {
+    "away": "cavaliers",
+    "away_score": 116,
+    "cover": "away",
+    "final": true,
+    "gid": "388824",
+    "home": "bulls",
+    "home_score": 104,
+    "preseason": false,
+    "spread_away": null
+   },
+   {
+    "away": "jazz",
+    "away_score": 109,
+    "cover": "away",
+    "final": true,
+    "gid": "388826",
+    "home": "trail blazers",
+    "home_score": 118,
+    "preseason": false,
+    "spread_away": null
+   }
+  ]
  }
 }

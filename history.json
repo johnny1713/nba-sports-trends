@@ -5291,6 +5291,57 @@
    }
   },
   "picks": [],
+  "results": {
+   "396488": {
+    "away": 98,
+    "home": 107
+   },
+   "396489": {
+    "away": 129,
+    "home": 122
+   }
+  }
+ },
+ "2026-12-05": {
+  "games": {
+   "396490": {
+    "away": "celtics",
+    "home": "pistons"
+   },
+   "396491": {
+    "away": "grizzlies",
+    "home": "trail blazers"
+   }
+  },
+  "picks": [
+   {
+    "algo": "combined",
+    "bet_on": "home",
+    "direction": null,
+    "gid": "396490",
+    "line": null,
+    "market": "Moneyline",
+    "score": 52.5,
+    "score_sit": null,
+    "score_trend": 52.5,
+    "top_ai": true,
+    "top_sides": true,
+    "top_totals": false,
+    "warn": 0
+   },
+   {
+    "algo": "trend",
+    "bet_on": "home",
+    "direction": null,
+    "gid": "396490",
+    "line": null,
+    "market": "Moneyline",
+    "score": 52.5,
+    "score_sit": null,
+    "score_trend": 52.5,
+    "warn": 0
+   }
+  ],
   "results": {}
  }
 }

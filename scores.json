@@ -4880,5 +4880,32 @@
     "spread_away": null
    }
   ]
+ },
+ "2026-12-04": {
+  "complete": true,
+  "games": [
+   {
+    "away": "76ers",
+    "away_score": 98,
+    "cover": "home",
+    "final": true,
+    "gid": "396488",
+    "home": "hawks",
+    "home_score": 107,
+    "preseason": false,
+    "spread_away": null
+   },
+   {
+    "away": "spurs",
+    "away_score": 129,
+    "cover": "home",
+    "final": true,
+    "gid": "396489",
+    "home": "mavericks",
+    "home_score": 122,
+    "preseason": false,
+    "spread_away": null
+   }
+  ]
  }
 }

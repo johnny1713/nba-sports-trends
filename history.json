@@ -5467,6 +5467,112 @@
     "warn": 0
    }
   ],
+  "results": {
+   "396493": {
+    "away": 110,
+    "home": 121
+   },
+   "396494": {
+    "away": 109,
+    "home": 136
+   },
+   "396495": {
+    "away": 115,
+    "home": 112
+   },
+   "396496": {
+    "away": 118,
+    "home": 105
+   },
+   "396497": {
+    "away": 117,
+    "home": 113
+   },
+   "396498": {
+    "away": 104,
+    "home": 105
+   },
+   "396499": {
+    "away": 102,
+    "home": 115
+   }
+  }
+ },
+ "2026-12-07": {
+  "games": {
+   "396500": {
+    "away": "heat",
+    "home": "pacers"
+   },
+   "396501": {
+    "away": "hornets",
+    "home": "raptors"
+   },
+   "396502": {
+    "away": "warriors",
+    "home": "pelicans"
+   },
+   "396503": {
+    "away": "nets",
+    "home": "bulls"
+   }
+  },
+  "picks": [
+   {
+    "algo": "combined",
+    "bet_on": "away",
+    "direction": null,
+    "gid": "396500",
+    "line": null,
+    "market": "Moneyline",
+    "score": 66.6,
+    "score_sit": null,
+    "score_trend": 66.6,
+    "top_ai": true,
+    "top_sides": true,
+    "top_totals": false,
+    "warn": 0
+   },
+   {
+    "algo": "trend",
+    "bet_on": "away",
+    "direction": null,
+    "gid": "396500",
+    "line": null,
+    "market": "Moneyline",
+    "score": 66.6,
+    "score_sit": null,
+    "score_trend": 66.6,
+    "warn": 0
+   },
+   {
+    "algo": "combined",
+    "bet_on": "home",
+    "direction": null,
+    "gid": "396503",
+    "line": null,
+    "market": "Moneyline",
+    "score": 57.1,
+    "score_sit": null,
+    "score_trend": 57.1,
+    "top_ai": true,
+    "top_sides": true,
+    "top_totals": false,
+    "warn": 1
+   },
+   {
+    "algo": "trend",
+    "bet_on": "home",
+    "direction": null,
+    "gid": "396503",
+    "line": null,
+    "market": "Moneyline",
+    "score": 57.1,
+    "score_sit": null,
+    "score_trend": 57.1,
+    "warn": 1
+   }
+  ],
   "results": {}
  }
 }

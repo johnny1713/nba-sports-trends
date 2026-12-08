@@ -5603,7 +5603,35 @@
     "home": "grizzlies"
    }
   },
-  "picks": [],
+  "picks": [
+   {
+    "algo": "combined",
+    "bet_on": "home",
+    "direction": null,
+    "gid": "396689",
+    "line": null,
+    "market": "Moneyline",
+    "score": 49.6,
+    "score_sit": null,
+    "score_trend": 49.6,
+    "top_ai": false,
+    "top_sides": false,
+    "top_totals": false,
+    "warn": 0
+   },
+   {
+    "algo": "trend",
+    "bet_on": "home",
+    "direction": null,
+    "gid": "396689",
+    "line": null,
+    "market": "Moneyline",
+    "score": 49.6,
+    "score_sit": null,
+    "score_trend": 49.6,
+    "warn": 0
+   }
+  ],
   "results": {}
  }
 }

@@ -5520,57 +5520,57 @@
   "picks": [
    {
     "algo": "combined",
-    "bet_on": "away",
+    "bet_on": "home",
     "direction": null,
-    "gid": "396500",
+    "gid": "396503",
     "line": null,
     "market": "Moneyline",
-    "score": 66.6,
+    "score": 57.1,
     "score_sit": null,
-    "score_trend": 66.6,
+    "score_trend": 57.1,
     "top_ai": true,
     "top_sides": true,
     "top_totals": false,
-    "warn": 0
+    "warn": 1
    },
    {
     "algo": "trend",
-    "bet_on": "away",
+    "bet_on": "home",
     "direction": null,
-    "gid": "396500",
+    "gid": "396503",
     "line": null,
     "market": "Moneyline",
-    "score": 66.6,
+    "score": 57.1,
     "score_sit": null,
-    "score_trend": 66.6,
-    "warn": 0
+    "score_trend": 57.1,
+    "warn": 1
    },
    {
     "algo": "combined",
-    "bet_on": "home",
+    "bet_on": "away",
     "direction": null,
-    "gid": "396503",
+    "gid": "396500",
     "line": null,
     "market": "Moneyline",
-    "score": 57.1,
+    "score": 66.6,
     "score_sit": null,
-    "score_trend": 57.1,
+    "score_trend": 66.6,
     "top_ai": true,
     "top_sides": true,
     "top_totals": false,
-    "warn": 1
+    "warn": 0
    },
    {
     "algo": "trend",
-    "bet_on": "home",
+    "bet_on": "away",
     "direction": null,
-    "gid": "396503",
+    "gid": "396500",
     "line": null,
     "market": "Moneyline",
-    "score": 57.1,
+    "score": 66.6,
     "score_sit": null,
-    "score_trend": 57.1,
-    "warn": 1
+    "score_trend": 66.6,
+    "warn": 0
    }
   ],
   "results": {}

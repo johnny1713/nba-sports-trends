@@ -5701,6 +5701,33 @@
   "picks": [
    {
     "algo": "combined",
+    "bet_on": "home",
+    "direction": null,
+    "gid": "396511",
+    "line": null,
+    "market": "Moneyline",
+    "score": 68.6,
+    "score_sit": null,
+    "score_trend": 68.6,
+    "top_ai": true,
+    "top_sides": true,
+    "top_totals": false,
+    "warn": 0
+   },
+   {
+    "algo": "trend",
+    "bet_on": "home",
+    "direction": null,
+    "gid": "396511",
+    "line": null,
+    "market": "Moneyline",
+    "score": 68.6,
+    "score_sit": null,
+    "score_trend": 68.6,
+    "warn": 0
+   },
+   {
+    "algo": "combined",
     "bet_on": null,
     "direction": "Over",
     "gid": "396508",
@@ -5751,33 +5778,6 @@
     "score": 39.6,
     "score_sit": null,
     "score_trend": 39.6,
-    "warn": 0
-   },
-   {
-    "algo": "combined",
-    "bet_on": "home",
-    "direction": null,
-    "gid": "396511",
-    "line": null,
-    "market": "Moneyline",
-    "score": 68.6,
-    "score_sit": null,
-    "score_trend": 68.6,
-    "top_ai": true,
-    "top_sides": true,
-    "top_totals": false,
-    "warn": 0
-   },
-   {
-    "algo": "trend",
-    "bet_on": "home",
-    "direction": null,
-    "gid": "396511",
-    "line": null,
-    "market": "Moneyline",
-    "score": 68.6,
-    "score_sit": null,
-    "score_trend": 68.6,
     "warn": 0
    }
   ],

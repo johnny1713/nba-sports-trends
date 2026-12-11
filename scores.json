@@ -4756,19 +4756,8 @@
   ]
  },
  "2026-12-09": {
-  "complete": false,
+  "complete": true,
   "games": [
-   {
-    "away": "rockets",
-    "away_score": null,
-    "cover": null,
-    "final": false,
-    "gid": "396514",
-    "home": "clippers",
-    "home_score": null,
-    "preseason": false,
-    "spread_away": null
-   },
    {
     "away": "knicks",
     "away_score": 114,
@@ -4898,25 +4887,25 @@
     "gid": "396512",
     "home": "warriors",
     "home_score": 142,
+    "preseason": false,
+    "spread_away": null
+   },
+   {
+    "away": "rockets",
+    "away_score": 127,
+    "cover": "away",
+    "final": true,
+    "gid": "396514",
+    "home": "clippers",
+    "home_score": 113,
     "preseason": false,
     "spread_away": null
    }
   ]
  },
  "2026-12-10": {
-  "complete": false,
+  "complete": true,
   "games": [
-   {
-    "away": "rockets",
-    "away_score": null,
-    "cover": null,
-    "final": false,
-    "gid": "396514",
-    "home": "clippers",
-    "home_score": null,
-    "preseason": false,
-    "spread_away": null
-   },
    {
     "away": "knicks",
     "away_score": 114,
@@ -5046,6 +5035,17 @@
     "gid": "396512",
     "home": "warriors",
     "home_score": 142,
+    "preseason": false,
+    "spread_away": null
+   },
+   {
+    "away": "rockets",
+    "away_score": 127,
+    "cover": "away",
+    "final": true,
+    "gid": "396514",
+    "home": "clippers",
+    "home_score": 113,
     "preseason": false,
     "spread_away": null
    }

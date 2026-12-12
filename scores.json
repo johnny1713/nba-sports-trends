@@ -1,53 +1,4 @@
 {
- "2026-10-12": {
-  "complete": true,
-  "games": [
-   {
-    "away": "nets",
-    "away_score": 131,
-    "cover": "away",
-    "final": true,
-    "gid": "389856",
-    "home": "wizards",
-    "home_score": 122,
-    "preseason": true,
-    "spread_away": null
-   },
-   {
-    "away": "thunder",
-    "away_score": 110,
-    "cover": "away",
-    "final": true,
-    "gid": "388340",
-    "home": "hawks",
-    "home_score": 113,
-    "preseason": true,
-    "spread_away": null
-   },
-   {
-    "away": "timberwolves",
-    "away_score": 122,
-    "cover": "away",
-    "final": true,
-    "gid": "389831",
-    "home": "knicks",
-    "home_score": 104,
-    "preseason": true,
-    "spread_away": null
-   },
-   {
-    "away": "spurs",
-    "away_score": 109,
-    "cover": "home",
-    "final": true,
-    "gid": "389857",
-    "home": "jazz",
-    "home_score": 119,
-    "preseason": true,
-    "spread_away": null
-   }
-  ]
- },
  "2026-10-13": {
   "complete": true,
   "games": [
@@ -5046,6 +4997,22 @@
     "gid": "396514",
     "home": "clippers",
     "home_score": 113,
+    "preseason": false,
+    "spread_away": null
+   }
+  ]
+ },
+ "2026-12-11": {
+  "complete": true,
+  "games": [
+   {
+    "away": "spurs",
+    "away_score": 84,
+    "cover": "home",
+    "final": true,
+    "gid": "396719",
+    "home": "celtics",
+    "home_score": 94,
     "preseason": false,
     "spread_away": null
    }

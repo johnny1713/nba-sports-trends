@@ -5844,6 +5844,77 @@
    }
   },
   "picks": [],
+  "results": {
+   "396719": {
+    "away": 84,
+    "home": 94
+   }
+  }
+ },
+ "2026-12-12": {
+  "games": {
+   "388827": {
+    "away": "bucks",
+    "home": "grizzlies"
+   },
+   "388828": {
+    "away": "hornets",
+    "home": "wizards"
+   },
+   "388829": {
+    "away": "magic",
+    "home": "76ers"
+   },
+   "388830": {
+    "away": "warriors",
+    "home": "cavaliers"
+   },
+   "388831": {
+    "away": "knicks",
+    "home": "heat"
+   },
+   "388832": {
+    "away": "timberwolves",
+    "home": "suns"
+   },
+   "388833": {
+    "away": "nuggets",
+    "home": "jazz"
+   },
+   "388834": {
+    "away": "hawks",
+    "home": "trail blazers"
+   }
+  },
+  "picks": [
+   {
+    "algo": "combined",
+    "bet_on": "away",
+    "direction": null,
+    "gid": "388833",
+    "line": null,
+    "market": "Moneyline",
+    "score": 65.3,
+    "score_sit": null,
+    "score_trend": 65.3,
+    "top_ai": true,
+    "top_sides": true,
+    "top_totals": false,
+    "warn": 0
+   },
+   {
+    "algo": "trend",
+    "bet_on": "away",
+    "direction": null,
+    "gid": "388833",
+    "line": null,
+    "market": "Moneyline",
+    "score": 65.3,
+    "score_sit": null,
+    "score_trend": 65.3,
+    "warn": 0
+   }
+  ],
   "results": {}
  }
 }

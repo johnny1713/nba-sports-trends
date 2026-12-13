@@ -4959,19 +4959,8 @@
   ]
  },
  "2026-12-12": {
-  "complete": false,
+  "complete": true,
   "games": [
-   {
-    "away": "hawks",
-    "away_score": null,
-    "cover": null,
-    "final": false,
-    "gid": "388834",
-    "home": "trail blazers",
-    "home_score": null,
-    "preseason": false,
-    "spread_away": null
-   },
    {
     "away": "bucks",
     "away_score": 103,
@@ -5046,6 +5035,17 @@
     "gid": "388833",
     "home": "jazz",
     "home_score": 123,
+    "preseason": false,
+    "spread_away": null
+   },
+   {
+    "away": "hawks",
+    "away_score": 121,
+    "cover": "away",
+    "final": true,
+    "gid": "388834",
+    "home": "trail blazers",
+    "home_score": 114,
     "preseason": false,
     "spread_away": null
    }

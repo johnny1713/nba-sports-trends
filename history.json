@@ -6206,7 +6206,62 @@
     "home": "timberwolves"
    }
   },
-  "picks": [],
+  "picks": [
+   {
+    "algo": "combined",
+    "bet_on": "away",
+    "direction": null,
+    "gid": "388857",
+    "line": null,
+    "market": "Moneyline",
+    "score": 56.6,
+    "score_sit": null,
+    "score_trend": 56.6,
+    "top_ai": true,
+    "top_sides": true,
+    "top_totals": false,
+    "warn": 0
+   },
+   {
+    "algo": "trend",
+    "bet_on": "away",
+    "direction": null,
+    "gid": "388857",
+    "line": null,
+    "market": "Moneyline",
+    "score": 56.6,
+    "score_sit": null,
+    "score_trend": 56.6,
+    "warn": 0
+   },
+   {
+    "algo": "combined",
+    "bet_on": "home",
+    "direction": null,
+    "gid": "388864",
+    "line": null,
+    "market": "Moneyline",
+    "score": 56.6,
+    "score_sit": null,
+    "score_trend": 56.6,
+    "top_ai": true,
+    "top_sides": true,
+    "top_totals": false,
+    "warn": 0
+   },
+   {
+    "algo": "trend",
+    "bet_on": "home",
+    "direction": null,
+    "gid": "388864",
+    "line": null,
+    "market": "Moneyline",
+    "score": 56.6,
+    "score_sit": null,
+    "score_trend": 56.6,
+    "warn": 0
+   }
+  ],
   "results": {}
  }
 }

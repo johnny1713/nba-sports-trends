@@ -6140,6 +6140,69 @@
    }
   },
   "picks": [],
+  "results": {
+   "388852": {
+    "away": 117,
+    "home": 113
+   }
+  }
+ },
+ "2026-12-16": {
+  "games": {
+   "388854": {
+    "away": "clippers",
+    "home": "hornets"
+   },
+   "388855": {
+    "away": "suns",
+    "home": "pistons"
+   },
+   "388856": {
+    "away": "cavaliers",
+    "home": "magic"
+   },
+   "388857": {
+    "away": "warriors",
+    "home": "pacers"
+   },
+   "388858": {
+    "away": "wizards",
+    "home": "celtics"
+   },
+   "388859": {
+    "away": "mavericks",
+    "home": "nets"
+   },
+   "388860": {
+    "away": "spurs",
+    "home": "raptors"
+   },
+   "388861": {
+    "away": "knicks",
+    "home": "pelicans"
+   },
+   "388862": {
+    "away": "heat",
+    "home": "grizzlies"
+   },
+   "388863": {
+    "away": "kings",
+    "home": "thunder"
+   },
+   "388864": {
+    "away": "jazz",
+    "home": "bulls"
+   },
+   "388865": {
+    "away": "bucks",
+    "home": "rockets"
+   },
+   "388866": {
+    "away": "lakers",
+    "home": "timberwolves"
+   }
+  },
+  "picks": [],
   "results": {}
  }
 }

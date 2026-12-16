@@ -5003,19 +5003,8 @@
   ]
  },
  "2026-12-15": {
-  "complete": false,
+  "complete": true,
   "games": [
-   {
-    "away": "nuggets",
-    "away_score": null,
-    "cover": null,
-    "final": false,
-    "gid": "388853",
-    "home": "trail blazers",
-    "home_score": null,
-    "preseason": false,
-    "spread_away": null
-   },
    {
     "away": "spurs",
     "away_score": 117,
@@ -5024,6 +5013,17 @@
     "gid": "388852",
     "home": "cavaliers",
     "home_score": 113,
+    "preseason": false,
+    "spread_away": null
+   },
+   {
+    "away": "nuggets",
+    "away_score": 120,
+    "cover": "away",
+    "final": true,
+    "gid": "388853",
+    "home": "trail blazers",
+    "home_score": 111,
     "preseason": false,
     "spread_away": null
    }

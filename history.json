@@ -6316,5 +6316,23 @@
     "home": 118
    }
   }
+ },
+ "2026-12-17": {
+  "games": {
+   "388867": {
+    "away": "trail blazers",
+    "home": "pacers"
+   },
+   "388868": {
+    "away": "mavericks",
+    "home": "76ers"
+   },
+   "388869": {
+    "away": "hawks",
+    "home": "nuggets"
+   }
+  },
+  "picks": [],
+  "results": {}
  }
 }

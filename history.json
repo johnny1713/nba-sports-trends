@@ -6553,6 +6553,151 @@
    }
   },
   "picks": [],
+  "results": {
+   "388882": {
+    "away": 119,
+    "home": 108
+   },
+   "388883": {
+    "away": 91,
+    "home": 99
+   },
+   "388884": {
+    "away": 107,
+    "home": 128
+   },
+   "388885": {
+    "away": 114,
+    "home": 106
+   }
+  }
+ },
+ "2026-12-20": {
+  "games": {
+   "388886": {
+    "away": "wizards",
+    "home": "nets"
+   },
+   "388887": {
+    "away": "rockets",
+    "home": "raptors"
+   },
+   "388888": {
+    "away": "suns",
+    "home": "grizzlies"
+   },
+   "388889": {
+    "away": "jazz",
+    "home": "cavaliers"
+   },
+   "388890": {
+    "away": "kings",
+    "home": "heat"
+   },
+   "388891": {
+    "away": "thunder",
+    "home": "hawks"
+   },
+   "388892": {
+    "away": "spurs",
+    "home": "pelicans"
+   },
+   "388893": {
+    "away": "warriors",
+    "home": "bucks"
+   },
+   "388894": {
+    "away": "pistons",
+    "home": "celtics"
+   },
+   "388895": {
+    "away": "pacers",
+    "home": "clippers"
+   }
+  },
+  "picks": [
+   {
+    "algo": "combined",
+    "bet_on": "home",
+    "direction": null,
+    "gid": "388891",
+    "line": null,
+    "market": "Moneyline",
+    "score": 53.1,
+    "score_sit": null,
+    "score_trend": 53.1,
+    "top_ai": true,
+    "top_sides": true,
+    "top_totals": false,
+    "warn": 0
+   },
+   {
+    "algo": "trend",
+    "bet_on": "home",
+    "direction": null,
+    "gid": "388891",
+    "line": null,
+    "market": "Moneyline",
+    "score": 53.1,
+    "score_sit": null,
+    "score_trend": 53.1,
+    "warn": 0
+   },
+   {
+    "algo": "combined",
+    "bet_on": null,
+    "direction": "Over",
+    "gid": "388894",
+    "line": 214.5,
+    "market": "Total",
+    "score": 51.4,
+    "score_sit": 51.4,
+    "score_trend": null,
+    "top_ai": true,
+    "top_sides": false,
+    "top_totals": true,
+    "warn": 4
+   },
+   {
+    "algo": "sit",
+    "bet_on": null,
+    "direction": "Over",
+    "gid": "388894",
+    "line": 214.5,
+    "market": "Total",
+    "score": 51.4,
+    "score_sit": 51.4,
+    "score_trend": null,
+    "warn": 4
+   },
+   {
+    "algo": "combined",
+    "bet_on": "home",
+    "direction": null,
+    "gid": "388895",
+    "line": 5.5,
+    "market": "Spread",
+    "score": 52.4,
+    "score_sit": 52.4,
+    "score_trend": null,
+    "top_ai": true,
+    "top_sides": true,
+    "top_totals": false,
+    "warn": 1
+   },
+   {
+    "algo": "sit",
+    "bet_on": "home",
+    "direction": null,
+    "gid": "388895",
+    "line": 5.5,
+    "market": "Spread",
+    "score": 52.4,
+    "score_sit": 52.4,
+    "score_trend": null,
+    "warn": 1
+   }
+  ],
   "results": {}
  }
 }

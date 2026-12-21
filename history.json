@@ -6698,6 +6698,187 @@
     "warn": 1
    }
   ],
+  "results": {
+   "388886": {
+    "away": 102,
+    "home": 105
+   },
+   "388887": {
+    "away": 106,
+    "home": 108
+   },
+   "388888": {
+    "away": 105,
+    "home": 96
+   },
+   "388889": {
+    "away": 115,
+    "home": 119
+   },
+   "388890": {
+    "away": 107,
+    "home": 119
+   },
+   "388891": {
+    "away": 120,
+    "home": 110
+   },
+   "388892": {
+    "away": 109,
+    "home": 96
+   },
+   "388893": {
+    "away": 116,
+    "home": 101
+   },
+   "388894": {
+    "away": 115,
+    "home": 118
+   },
+   "388895": {
+    "away": 132,
+    "home": 124
+   }
+  }
+ },
+ "2026-12-21": {
+  "games": {
+   "388896": {
+    "away": "76ers",
+    "home": "hornets"
+   },
+   "388897": {
+    "away": "kings",
+    "home": "magic"
+   },
+   "388898": {
+    "away": "knicks",
+    "home": "cavaliers"
+   },
+   "388899": {
+    "away": "bulls",
+    "home": "heat"
+   },
+   "388900": {
+    "away": "trail blazers",
+    "home": "nets"
+   },
+   "388901": {
+    "away": "suns",
+    "home": "timberwolves"
+   },
+   "388902": {
+    "away": "grizzlies",
+    "home": "pelicans"
+   },
+   "388903": {
+    "away": "bucks",
+    "home": "spurs"
+   },
+   "388904": {
+    "away": "pacers",
+    "home": "lakers"
+   },
+   "388905": {
+    "away": "nuggets",
+    "home": "clippers"
+   }
+  },
+  "picks": [
+   {
+    "algo": "combined",
+    "bet_on": null,
+    "direction": "Under",
+    "gid": "388901",
+    "line": 221.5,
+    "market": "Total",
+    "score": 54.0,
+    "score_sit": 54.0,
+    "score_trend": null,
+    "top_ai": true,
+    "top_sides": false,
+    "top_totals": true,
+    "warn": 0
+   },
+   {
+    "algo": "sit",
+    "bet_on": null,
+    "direction": "Under",
+    "gid": "388901",
+    "line": 221.5,
+    "market": "Total",
+    "score": 54.0,
+    "score_sit": 54.0,
+    "score_trend": null,
+    "warn": 0
+   },
+   {
+    "algo": "combined",
+    "bet_on": null,
+    "direction": "Under",
+    "gid": "388904",
+    "line": 229.5,
+    "market": "Total",
+    "score": 73.1,
+    "score_sit": 73.1,
+    "score_trend": null,
+    "top_ai": true,
+    "top_sides": false,
+    "top_totals": true,
+    "warn": 3
+   },
+   {
+    "algo": "sit",
+    "bet_on": null,
+    "direction": "Under",
+    "gid": "388904",
+    "line": 229.5,
+    "market": "Total",
+    "score": 73.1,
+    "score_sit": 73.1,
+    "score_trend": null,
+    "warn": 3
+   },
+   {
+    "algo": "combined",
+    "bet_on": null,
+    "direction": "Under",
+    "gid": "388905",
+    "line": 234.5,
+    "market": "Total",
+    "score": 60.4,
+    "score_sit": 64.2,
+    "score_trend": 56.6,
+    "top_ai": true,
+    "top_sides": false,
+    "top_totals": true,
+    "warn": 1
+   },
+   {
+    "algo": "trend",
+    "bet_on": null,
+    "direction": "Under",
+    "gid": "388905",
+    "line": 234.5,
+    "market": "Total",
+    "score": 56.6,
+    "score_sit": 64.2,
+    "score_trend": 56.6,
+    "warn": 1
+   },
+   {
+    "algo": "sit",
+    "bet_on": null,
+    "direction": "Under",
+    "gid": "388905",
+    "line": 234.5,
+    "market": "Total",
+    "score": 64.2,
+    "score_sit": 64.2,
+    "score_trend": 56.6,
+    "warn": 1
+   }
+  ],
   "results": {}
  }
 }

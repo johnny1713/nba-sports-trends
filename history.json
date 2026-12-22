@@ -6879,6 +6879,120 @@
     "warn": 1
    }
   ],
+  "results": {
+   "388896": {
+    "away": 96,
+    "home": 107
+   },
+   "388897": {
+    "away": 103,
+    "home": 136
+   },
+   "388898": {
+    "away": 100,
+    "home": 107
+   },
+   "388899": {
+    "away": 122,
+    "home": 128
+   },
+   "388900": {
+    "away": 95,
+    "home": 112
+   },
+   "388901": {
+    "away": 119,
+    "home": 113
+   },
+   "388902": {
+    "away": 102,
+    "home": 90
+   },
+   "388903": {
+    "away": 103,
+    "home": 118
+   },
+   "388904": {
+    "away": 108,
+    "home": 109
+   },
+   "388905": {
+    "away": 126,
+    "home": 88
+   }
+  }
+ },
+ "2026-12-22": {
+  "games": {
+   "388906": {
+    "away": "raptors",
+    "home": "wizards"
+   },
+   "388907": {
+    "away": "pistons",
+    "home": "thunder"
+   },
+   "388908": {
+    "away": "mavericks",
+    "home": "warriors"
+   }
+  },
+  "picks": [
+   {
+    "algo": "combined",
+    "bet_on": null,
+    "direction": "Over",
+    "gid": "388907",
+    "line": 219.5,
+    "market": "Total",
+    "score": 52.5,
+    "score_sit": null,
+    "score_trend": 52.5,
+    "top_ai": true,
+    "top_sides": false,
+    "top_totals": true,
+    "warn": 1
+   },
+   {
+    "algo": "trend",
+    "bet_on": null,
+    "direction": "Over",
+    "gid": "388907",
+    "line": 219.5,
+    "market": "Total",
+    "score": 52.5,
+    "score_sit": null,
+    "score_trend": 52.5,
+    "warn": 1
+   },
+   {
+    "algo": "combined",
+    "bet_on": null,
+    "direction": "Under",
+    "gid": "388908",
+    "line": 228.0,
+    "market": "Total",
+    "score": 58.7,
+    "score_sit": 58.7,
+    "score_trend": null,
+    "top_ai": true,
+    "top_sides": false,
+    "top_totals": true,
+    "warn": 0
+   },
+   {
+    "algo": "sit",
+    "bet_on": null,
+    "direction": "Under",
+    "gid": "388908",
+    "line": 228.0,
+    "market": "Total",
+    "score": 58.7,
+    "score_sit": 58.7,
+    "score_trend": null,
+    "warn": 0
+   }
+  ],
   "results": {}
  }
 }

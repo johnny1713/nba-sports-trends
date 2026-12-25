@@ -7216,5 +7216,31 @@
     "home": 114
    }
   }
+ },
+ "2026-12-25": {
+  "games": {
+   "385511": {
+    "away": "spurs",
+    "home": "knicks"
+   },
+   "385512": {
+    "away": "heat",
+    "home": "celtics"
+   },
+   "385513": {
+    "away": "76ers",
+    "home": "lakers"
+   },
+   "385514": {
+    "away": "thunder",
+    "home": "timberwolves"
+   },
+   "385515": {
+    "away": "nuggets",
+    "home": "warriors"
+   }
+  },
+  "picks": [],
+  "results": {}
  }
 }

@@ -5226,17 +5226,6 @@
   "complete": false,
   "games": [
    {
-    "away": "spurs",
-    "away_score": null,
-    "cover": null,
-    "final": false,
-    "gid": "385511",
-    "home": "knicks",
-    "home_score": null,
-    "preseason": false,
-    "spread_away": null
-   },
-   {
     "away": "heat",
     "away_score": null,
     "cover": null,
@@ -5245,7 +5234,7 @@
     "home": "celtics",
     "home_score": null,
     "preseason": false,
-    "spread_away": 6.5
+    "spread_away": null
    },
    {
     "away": "76ers",
@@ -5279,6 +5268,17 @@
     "home_score": null,
     "preseason": false,
     "spread_away": -4.5
+   },
+   {
+    "away": "spurs",
+    "away_score": 93,
+    "cover": "home",
+    "final": true,
+    "gid": "385511",
+    "home": "knicks",
+    "home_score": 91,
+    "preseason": false,
+    "spread_away": null
    }
   ]
  }

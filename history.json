@@ -7241,6 +7241,120 @@
    }
   },
   "picks": [],
+  "results": {
+   "385511": {
+    "away": 93,
+    "home": 91
+   },
+   "385512": {
+    "away": 85,
+    "home": 131
+   },
+   "385513": {
+    "away": 126,
+    "home": 104
+   },
+   "385514": {
+    "away": 114,
+    "home": 107
+   },
+   "385515": {
+    "away": 116,
+    "home": 108
+   }
+  }
+ },
+ "2026-12-26": {
+  "games": {
+   "388924": {
+    "away": "trail blazers",
+    "home": "wizards"
+   },
+   "388925": {
+    "away": "hornets",
+    "home": "hawks"
+   },
+   "388926": {
+    "away": "pacers",
+    "home": "jazz"
+   },
+   "388927": {
+    "away": "pelicans",
+    "home": "nets"
+   },
+   "388928": {
+    "away": "raptors",
+    "home": "magic"
+   },
+   "388929": {
+    "away": "suns",
+    "home": "mavericks"
+   },
+   "388930": {
+    "away": "pistons",
+    "home": "bulls"
+   },
+   "388931": {
+    "away": "grizzlies",
+    "home": "clippers"
+   }
+  },
+  "picks": [
+   {
+    "algo": "combined",
+    "bet_on": null,
+    "direction": "Under",
+    "gid": "388926",
+    "line": 234.0,
+    "market": "Total",
+    "score": 64.2,
+    "score_sit": 64.2,
+    "score_trend": null,
+    "top_ai": true,
+    "top_sides": false,
+    "top_totals": true,
+    "warn": 1
+   },
+   {
+    "algo": "sit",
+    "bet_on": null,
+    "direction": "Under",
+    "gid": "388926",
+    "line": 234.0,
+    "market": "Total",
+    "score": 64.2,
+    "score_sit": 64.2,
+    "score_trend": null,
+    "warn": 1
+   },
+   {
+    "algo": "combined",
+    "bet_on": "home",
+    "direction": null,
+    "gid": "388927",
+    "line": null,
+    "market": "Moneyline",
+    "score": 53.4,
+    "score_sit": null,
+    "score_trend": 53.4,
+    "top_ai": true,
+    "top_sides": true,
+    "top_totals": false,
+    "warn": 0
+   },
+   {
+    "algo": "trend",
+    "bet_on": "home",
+    "direction": null,
+    "gid": "388927",
+    "line": null,
+    "market": "Moneyline",
+    "score": 53.4,
+    "score_sit": null,
+    "score_trend": 53.4,
+    "warn": 0
+   }
+  ],
   "results": {}
  }
 }

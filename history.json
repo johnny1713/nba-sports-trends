@@ -7913,6 +7913,128 @@
     "warn": 0
    }
   ],
+  "results": {
+   "388957": {
+    "away": 97,
+    "home": 115
+   },
+   "388958": {
+    "away": 100,
+    "home": 113
+   },
+   "388959": {
+    "away": 115,
+    "home": 100
+   },
+   "388960": {
+    "away": 115,
+    "home": 111
+   },
+   "388961": {
+    "away": 117,
+    "home": 123
+   },
+   "388962": {
+    "away": 105,
+    "home": 106
+   }
+  }
+ },
+ "2026-12-31": {
+  "games": {
+   "388963": {
+    "away": "spurs",
+    "home": "hornets"
+   },
+   "388964": {
+    "away": "clippers",
+    "home": "cavaliers"
+   },
+   "388965": {
+    "away": "bucks",
+    "home": "hawks"
+   },
+   "388966": {
+    "away": "magic",
+    "home": "pacers"
+   },
+   "388967": {
+    "away": "nuggets",
+    "home": "timberwolves"
+   },
+   "388968": {
+    "away": "nets",
+    "home": "kings"
+   },
+   "388969": {
+    "away": "lakers",
+    "home": "pelicans"
+   },
+   "388970": {
+    "away": "heat",
+    "home": "thunder"
+   },
+   "388971": {
+    "away": "knicks",
+    "home": "suns"
+   }
+  },
+  "picks": [
+   {
+    "algo": "combined",
+    "bet_on": null,
+    "direction": "Over",
+    "gid": "388970",
+    "line": 226.5,
+    "market": "Total",
+    "score": 51.5,
+    "score_sit": null,
+    "score_trend": 51.5,
+    "top_ai": true,
+    "top_sides": false,
+    "top_totals": true,
+    "warn": 0
+   },
+   {
+    "algo": "trend",
+    "bet_on": null,
+    "direction": "Over",
+    "gid": "388970",
+    "line": 226.5,
+    "market": "Total",
+    "score": 51.5,
+    "score_sit": null,
+    "score_trend": 51.5,
+    "warn": 0
+   },
+   {
+    "algo": "combined",
+    "bet_on": "away",
+    "direction": null,
+    "gid": "388969",
+    "line": null,
+    "market": "Moneyline",
+    "score": 66.3,
+    "score_sit": null,
+    "score_trend": 66.3,
+    "top_ai": true,
+    "top_sides": true,
+    "top_totals": false,
+    "warn": 1
+   },
+   {
+    "algo": "trend",
+    "bet_on": "away",
+    "direction": null,
+    "gid": "388969",
+    "line": null,
+    "market": "Moneyline",
+    "score": 66.3,
+    "score_sit": null,
+    "score_trend": 66.3,
+    "warn": 1
+   }
+  ],
   "results": {}
  }
 }

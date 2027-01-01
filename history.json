@@ -8035,6 +8035,182 @@
     "warn": 1
    }
   ],
+  "results": {
+   "388963": {
+    "away": 115,
+    "home": 93
+   },
+   "388964": {
+    "away": 123,
+    "home": 135
+   },
+   "388965": {
+    "away": 111,
+    "home": 128
+   },
+   "388966": {
+    "away": 135,
+    "home": 110
+   },
+   "388967": {
+    "away": 123,
+    "home": 114
+   },
+   "388968": {
+    "away": 129,
+    "home": 105
+   },
+   "388969": {
+    "away": 116,
+    "home": 111
+   },
+   "388970": {
+    "away": 109,
+    "home": 114
+   },
+   "388971": {
+    "away": 102,
+    "home": 121
+   }
+  }
+ },
+ "2027-01-01": {
+  "games": {
+   "388972": {
+    "away": "spurs",
+    "home": "wizards"
+   },
+   "388973": {
+    "away": "clippers",
+    "home": "raptors"
+   },
+   "388974": {
+    "away": "magic",
+    "home": "pistons"
+   },
+   "388975": {
+    "away": "76ers",
+    "home": "bucks"
+   },
+   "388976": {
+    "away": "mavericks",
+    "home": "rockets"
+   },
+   "388977": {
+    "away": "celtics",
+    "home": "jazz"
+   }
+  },
+  "picks": [
+   {
+    "algo": "combined",
+    "bet_on": null,
+    "direction": "Under",
+    "gid": "388972",
+    "line": 217.0,
+    "market": "Total",
+    "score": 64.2,
+    "score_sit": 64.2,
+    "score_trend": null,
+    "top_ai": true,
+    "top_sides": false,
+    "top_totals": true,
+    "warn": 0
+   },
+   {
+    "algo": "sit",
+    "bet_on": null,
+    "direction": "Under",
+    "gid": "388972",
+    "line": 217.0,
+    "market": "Total",
+    "score": 64.2,
+    "score_sit": 64.2,
+    "score_trend": null,
+    "warn": 0
+   },
+   {
+    "algo": "combined",
+    "bet_on": "away",
+    "direction": null,
+    "gid": "388975",
+    "line": null,
+    "market": "Moneyline",
+    "score": 62.5,
+    "score_sit": null,
+    "score_trend": 62.5,
+    "top_ai": true,
+    "top_sides": true,
+    "top_totals": false,
+    "warn": 0
+   },
+   {
+    "algo": "trend",
+    "bet_on": "away",
+    "direction": null,
+    "gid": "388975",
+    "line": null,
+    "market": "Moneyline",
+    "score": 62.5,
+    "score_sit": null,
+    "score_trend": 62.5,
+    "warn": 0
+   },
+   {
+    "algo": "combined",
+    "bet_on": "away",
+    "direction": null,
+    "gid": "388976",
+    "line": null,
+    "market": "Moneyline",
+    "score": 50.2,
+    "score_sit": null,
+    "score_trend": 50.2,
+    "top_ai": true,
+    "top_sides": true,
+    "top_totals": false,
+    "warn": 0
+   },
+   {
+    "algo": "trend",
+    "bet_on": "away",
+    "direction": null,
+    "gid": "388976",
+    "line": null,
+    "market": "Moneyline",
+    "score": 50.2,
+    "score_sit": null,
+    "score_trend": 50.2,
+    "warn": 0
+   },
+   {
+    "algo": "combined",
+    "bet_on": null,
+    "direction": "Under",
+    "gid": "388977",
+    "line": 225.5,
+    "market": "Total",
+    "score": 64.2,
+    "score_sit": 64.2,
+    "score_trend": null,
+    "top_ai": true,
+    "top_sides": false,
+    "top_totals": true,
+    "warn": 0
+   },
+   {
+    "algo": "sit",
+    "bet_on": null,
+    "direction": "Under",
+    "gid": "388977",
+    "line": 225.5,
+    "market": "Total",
+    "score": 64.2,
+    "score_sit": 64.2,
+    "score_trend": null,
+    "warn": 0
+   }
+  ],
   "results": {}
  }
 }

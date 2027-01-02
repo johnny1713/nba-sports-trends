@@ -8211,6 +8211,77 @@
     "warn": 0
    }
   ],
+  "results": {
+   "388972": {
+    "away": 120,
+    "home": 101
+   },
+   "388973": {
+    "away": 95,
+    "home": 130
+   },
+   "388974": {
+    "away": 104,
+    "home": 119
+   },
+   "388975": {
+    "away": 113,
+    "home": 101
+   },
+   "388976": {
+    "away": 114,
+    "home": 104
+   },
+   "388977": {
+    "away": 121,
+    "home": 107
+   }
+  }
+ },
+ "2027-01-02": {
+  "games": {
+   "388978": {
+    "away": "cavaliers",
+    "home": "hornets"
+   },
+   "388979": {
+    "away": "knicks",
+    "home": "nuggets"
+   },
+   "388980": {
+    "away": "heat",
+    "home": "pelicans"
+   },
+   "388981": {
+    "away": "timberwolves",
+    "home": "pacers"
+   },
+   "388982": {
+    "away": "mavericks",
+    "home": "hawks"
+   },
+   "388983": {
+    "away": "jazz",
+    "home": "thunder"
+   },
+   "388984": {
+    "away": "lakers",
+    "home": "bulls"
+   },
+   "388985": {
+    "away": "nets",
+    "home": "warriors"
+   },
+   "388986": {
+    "away": "kings",
+    "home": "suns"
+   },
+   "388987": {
+    "away": "celtics",
+    "home": "trail blazers"
+   }
+  },
+  "picks": [],
   "results": {}
  }
 }
